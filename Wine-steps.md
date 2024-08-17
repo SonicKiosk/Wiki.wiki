@@ -1,0 +1,12 @@
+# Running kiosk in wine
+
+First you'll want to obtain the C:\Sonic folder and extract it at the drive_c\Sonic folder in your wine prefix.
+
+Then install dxvk through winetricks `winetricks dxvk` and run explorer `wine explorer.exe`
+
+Navigate to C:\Sonic\bin\stall\versions\x.x.x\ and run stall.exe
+
+The python big red button script works as it does on windows
+
+Known working versions:
+* 7.0.0.294
