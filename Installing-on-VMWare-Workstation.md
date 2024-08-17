@@ -38,6 +38,6 @@ Download [this](https://packages.vmware.com/tools/releases/10.0.0/windows/VMware
 
 If you are in the Sonic account press VM then send ctrl-alt-delete then press logoff and login to the admin account.
 
-once you are logged in insert the VMWare tools iso you downloaded and run setup (not setup64) then proceed with the vmware tools setup.
+Once you are logged in insert the VMWare tools iso you downloaded and run setup (not setup64) then proceed with the vmware tools setup.
 
 That's it you are now done with installing the Sonic Kiosk image on VMWare
