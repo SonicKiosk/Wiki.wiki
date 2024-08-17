@@ -5,3 +5,5 @@ adjust -m to how much memory you want to allocate.
 Notes: no version will launch because QEMU doesn't provide 3D acceleration in windows, however you can explore the operating system. The shell (HKCU) is set to stall_bootstrapper.exe, change this to explorer.exe to get a normal system experience.
 
 Amd CPUs seem to have issues, you can try and play around with -cpu to find what works for you 
+
+[More indepth guide](https://github.com/SonicKiosk/Wiki/wiki/Installing-on-QEMU)
