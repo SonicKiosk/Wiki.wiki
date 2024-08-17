@@ -13,3 +13,5 @@ Debian: `sudo apt install qemu-utils qemu-system-x86 qemu-system-gui -y`
 The image might take a bit to boot up. If you need to press ctrl-alt-delete then enter `sendkey ctrl-alt-delete` in QEMU Monitor
 
 This uses `qemu-system-i386` because the image is 32-bit and 2GB can be substituted with any amount you want.
+
+Notes: no version will launch because QEMU doesn't provide 3D acceleration in windows, however you can explore the operating system. The shell (HKCU) is set to stall_bootstrapper.exe, change this to explorer.exe to get a normal system experience. Also there seems to be some issues with AMD cpus.
