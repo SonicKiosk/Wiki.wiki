@@ -10,3 +10,4 @@ The python big red button script works as it does on windows
 
 Known working versions:
 * 7.0.0.294
+* 7.0.0.322
