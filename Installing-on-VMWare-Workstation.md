@@ -21,7 +21,7 @@ This assumes there in the same directory
 
 Open VMWare and press File then New Virtual Machine
 
-Click Custom then press next you don't have to change hardware compatability.
+Click Custom then press next and set hardware compatability Workstation 17.0.
 
 Click I will install the operating system later. Then press next
 
