@@ -6,4 +6,4 @@ Notes: no version will launch because QEMU doesn't provide 3D acceleration in wi
 
 Amd CPUs seem to have issues, you can try and play around with -cpu to find what works for you 
 
-[More indepth guide](https://github.com/SonicKiosk/Wiki/wiki/Installing-on-QEMU)
+[More in depth guide](https://github.com/SonicKiosk/Wiki/wiki/Installing-on-QEMU)
