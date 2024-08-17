@@ -36,7 +36,7 @@ Now you can start your VM.
 ## Setting Up VMWare tools
 Download [this](https://packages.vmware.com/tools/releases/10.0.0/windows/VMware-tools-windows-10.0.0-3000743.iso) version
 
-If you are in the Sonic account press VM then send ctrl-alt-delete then press logoff and login to the admin account.
+If you are in the Sonic account press VM then send ctrl-alt-delete then press logoff and login to the admin account [passwords if needed](https://github.com/SonicKiosk/Wiki/wiki/Passwords#passwords).
 
 Once you are logged in insert the VMWare tools iso you downloaded and run setup (not setup64) then proceed with the vmware tools setup.
 
