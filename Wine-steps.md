@@ -1,8 +1,8 @@
 # Running kiosk in wine
 
-First you'll want to obtain the C:\Sonic folder and extract it at the drive_c\Sonic folder in your wine prefix.
+First you'll want to obtain the C:\Sonic folder and extract it at the drive_c\Sonic folder in your wineprefix.
 
-Then install dxvk through winetricks `winetricks dxvk` and run explorer `wine explorer.exe`
+Then install dxvk through [winetricks](https://github.com/Winetricks/winetricks) (`winetricks dxvk`) and run explorer `wine explorer.exe`
 
 Navigate to C:\Sonic\bin\stall\versions\x.x.x\ and run stall.exe
 
