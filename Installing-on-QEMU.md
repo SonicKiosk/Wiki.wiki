@@ -1,6 +1,6 @@
 # Running The Sonic Kiosk image in QEMU
 
-First obtain the image from [here](https://archive.org/details/SonicSSDImages) (I went with Sonic1.img.gz)
+First obtain the image from [here](https://archive.org/details/SonicSSDImages) (This guide uses Sonic1.img.gz, but any others can be used.) and decompress it.
 
 ## Install QEMU
 Arch: `sudo pacman -S qemu-full`
