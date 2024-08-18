@@ -2,7 +2,7 @@
 
 First obtain the image from [here](https://archive.org/details/SonicSSDImages) (I went with Sonic1.img.gz)
 
-## Install Qemu
+## Install QEMU
 Arch: `sudo pacman -S qemu-full`
 
 Debian: `sudo apt install qemu-utils qemu-system-x86 qemu-system-gui -y`
